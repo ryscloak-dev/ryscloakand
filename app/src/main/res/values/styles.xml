@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RysCloak" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">@color/cloak_mint</item>
+        <item name="android:windowBackground">@color/cloak_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/cloak_background</item>
+        <item name="android:navigationBarColor">@color/cloak_background</item>
+    </style>
+</resources>

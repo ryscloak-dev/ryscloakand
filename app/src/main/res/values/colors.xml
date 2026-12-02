@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cloak_background">#090C10</color>
+    <color name="cloak_surface">#13181F</color>
+    <color name="cloak_border">#313942</color>
+    <color name="cloak_mint">#6BF0B5</color>
+</resources>
